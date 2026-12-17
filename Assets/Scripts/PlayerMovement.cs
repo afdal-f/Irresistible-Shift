@@ -76,7 +76,6 @@ public class PlayerMovement : MonoBehaviour
         {
             verticalVelocity = Mathf.Sqrt(-2 * gravity * jumpHeight);
         }
-        Debug.Log(control.Player.Jump.IsPressed());
     }
 
     void Sprinting()
